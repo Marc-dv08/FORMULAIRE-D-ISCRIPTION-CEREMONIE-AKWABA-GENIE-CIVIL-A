@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5b800">
+
+    <title>Inscription - Génie Civil</title>
+
+    <!-- Police -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="form-card">
+
+            <!-- HEADER -->
+            <header class="header">
+
+                <div class="logo">
+                    <i class="bi bi-buildings"></i>
+                </div>
+
+                <span class="eyebrow">FILIÈRE GÉNIE CIVIL</span>
+
+                <h1>
+                    FORMULAIRE
+                    <span>D'INSCRIPTION</span>
+                </h1>
+
+                <p>
+                    Bienvenue dans la communauté du Génie Civil.
+                    Remplis ce formulaire pour confirmer ton inscription. <br>
+                    Dévéloppé par Johan N'Guessan - 05 66 12 78 70
+                </p>
+
+            </header>
+
+            <!-- FORMULAIRE -->
+            <form id="Formulaire">
+
+                <div class="section-title">
+                    <i class="bi bi-person-lines-fill"></i>
+                    <span>Informations personnelles</span>
+                </div>
+
+                <div class="form-grid">
+
+                    <!-- NOM -->
+                    <div class="form-group full-width">
+
+                        <label for="nom">
+                            Nom et prénoms <span>*</span>
+                        </label>
+
+                        <div class="input-box">
+                            <i class="bi bi-person"></i>
+
+                            <input
+                                type="text"
+                                id="nom"
+                                name="nom"
+                                placeholder="Ex : N'Guessan Johan Marc-Aurèle"
+                                autocomplete="name"
+                                required
+                                minlength="3"
+                            >
+                        </div>
+
+                    </div>
+
+                    <!-- ANNEE -->
+                    <div class="form-group full-width">
+
+                        <label for="annee">
+                            Année d'études <span>*</span>
+                        </label>
+
+                        <div class="input-box">
+                            <i class="bi bi-mortarboard"></i>
+
+                            <select id="annee" name="annee" required>
+
+                                <option value="" selected disabled>
+                                    Sélectionne ton année
+                                </option>
+
+                                <option value="Première année">
+                                    Première année
+                                </option>
+
+                                <option value="Deuxième année">
+                                    Deuxième année
+                                </option>
+
+                                <option value="Troisième année">
+                                    Troisième année
+                                </option>
+
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="form-group full-width">
+
+                        <label for="email">
+                            Adresse e-mail <span>*</span>
+                        </label>
+
+                        <div class="input-box">
+                            <i class="bi bi-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="exemple@gmail.com"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- INFORMATION -->
+                <div class="info-box">
+
+                    <i class="bi bi-info-circle-fill"></i>
+
+                    <p>
+                        Après validation de ton inscription, tu recevras
+                        un e-mail contenant ton QR Code personnel.
+                        Ce QR Code sera utilisé pour confirmer ton inscription.
+                    </p>
+
+                </div>
+
+                <!-- MESSAGE -->
+                <div
+                    id="message"
+                    class="message"
+                    role="status"
+                    aria-live="polite">
+                </div>
+
+                <!-- BOUTON -->
+                <button type="submit" id="boutton-valid">
+
+                    <span>VALIDER MON INSCRIPTION</span>
+
+                    <i class="bi bi-arrow-right-circle-fill"></i>
+
+                </button>
+
+            </form>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+
+                <p>
+                    <i class="bi bi-shield-check"></i>
+                    Inscription sécurisée
+                </p>
+
+                <span>
+                    © 2026 Johan N'Guessan - 05 66 12 78 70 — Tous droits réservés 
+                </span>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

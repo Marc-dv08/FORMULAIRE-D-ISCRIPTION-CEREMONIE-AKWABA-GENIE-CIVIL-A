@@ -1,0 +1,512 @@
+/* =========================================
+   GENIE CIVIL - FORMULAIRE
+   DESIGN : WHITE GLASS & YELLOW CONSTRUCTION
+========================================= */
+
+:root {
+    --yellow: #f5b800;
+    --yellow-dark: #d99b00;
+    --yellow-light: #ffdc73;
+
+    --anthracite: #202326;
+    --text: #292929;
+    --muted: #666666;
+    --white: #ffffff;
+
+    --success: #15803d;
+    --error: #dc2626;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+    min-height: 100vh;
+    padding: 35px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: 'Inter', sans-serif;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.08),
+            rgba(0, 0, 0, 0.08)
+        ),
+        url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=85&w=2000")
+        center / cover no-repeat fixed;
+}
+
+/* CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 570px;
+}
+
+/* FORM CARD */
+
+.form-card {
+    width: 100%;
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.70);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.22);
+
+    animation: apparition 0.8s ease;
+}
+
+/* ANIMATION */
+
+@keyframes apparition {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* HEADER */
+
+.header {
+    padding: 35px 28px 30px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.22);
+
+    border-bottom: 2px solid var(--yellow);
+}
+
+/* LOGO */
+
+.logo {
+    width: 72px;
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 18px;
+
+    color: var(--yellow-dark);
+
+    font-size: 32px;
+
+    background: rgba(245, 184, 0, 0.16);
+
+    border: 1px solid rgba(217, 155, 0, 0.45);
+    border-radius: 50%;
+}
+
+/* EYEBROW */
+
+.eyebrow {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #9a6d00;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* TITLE */
+
+.header h1 {
+    color: var(--anthracite);
+
+    font-size: clamp(23px, 5vw, 31px);
+    font-weight: 900;
+
+    letter-spacing: -1px;
+    line-height: 1.4;
+}
+
+.header h1 span {
+    display: block;
+    color: var(--yellow-dark);
+}
+
+/* HEADER TEXT */
+
+.header p {
+    max-width: 440px;
+
+    margin: 13px auto 0;
+
+    color: #444444;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* FORM */
+
+form {
+    padding: 32px;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+    color: var(--anthracite);
+
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.section-title i {
+    color: var(--yellow-dark);
+    font-size: 21px;
+}
+
+/* FORM GRID */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 21px;
+}
+
+.form-group {
+    min-width: 0;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* LABEL */
+
+label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: #303030;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+label span {
+    color: #c58b00;
+}
+
+/* INPUT BOX */
+
+.input-box {
+    min-height: 55px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0 15px;
+
+    background: rgba(255, 255, 255, 0.48);
+
+    border: 1px solid rgba(70, 70, 70, 0.20);
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.input-box:focus-within {
+    background: rgba(255, 255, 255, 0.88);
+
+    border-color: var(--yellow-dark);
+
+    box-shadow:
+        0 0 0 4px rgba(245, 184, 0, 0.13);
+}
+
+.input-box > i {
+    flex-shrink: 0;
+
+    color: var(--yellow-dark);
+
+    font-size: 19px;
+}
+
+/* INPUT AND SELECT */
+
+input,
+select {
+    width: 100%;
+    min-width: 0;
+    height: 53px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: var(--anthracite);
+
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input::placeholder {
+    color: #777777;
+}
+
+select {
+    cursor: pointer;
+}
+
+select option {
+    color: var(--anthracite);
+    background: white;
+}
+
+/* INFO BOX */
+
+.info-box {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin-top: 25px;
+    padding: 16px;
+
+    background: rgba(245, 184, 0, 0.12);
+
+    border: 1px solid rgba(217, 155, 0, 0.32);
+    border-radius: 12px;
+}
+
+.info-box i {
+    flex-shrink: 0;
+
+    margin-top: 2px;
+
+    color: var(--yellow-dark);
+
+    font-size: 19px;
+}
+
+.info-box p {
+    color: #554100;
+
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* MESSAGE */
+
+.message {
+    display: none;
+
+    margin-top: 20px;
+    padding: 14px;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.message.success,
+.message.error {
+    display: block;
+}
+
+.message.success {
+    color: var(--success);
+
+    background: rgba(21, 128, 61, 0.10);
+
+    border: 1px solid rgba(21, 128, 61, 0.25);
+}
+
+.message.error {
+    color: var(--error);
+
+    background: rgba(220, 38, 38, 0.10);
+
+    border: 1px solid rgba(220, 38, 38, 0.25);
+}
+
+/* BUTTON */
+
+#boutton-valid {
+    width: 100%;
+    min-height: 57px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-top: 23px;
+    padding: 14px;
+
+    color: var(--anthracite);
+
+    background: linear-gradient(
+        135deg,
+        var(--yellow),
+        #ffd34d
+    );
+
+    border: none;
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.4px;
+
+    box-shadow:
+        0 8px 22px rgba(245, 184, 0, 0.22);
+
+    transition: all 0.3s ease;
+}
+
+#boutton-valid:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    background: linear-gradient(
+        135deg,
+        #ffd34d,
+        var(--yellow)
+    );
+
+    box-shadow:
+        0 12px 28px rgba(245, 184, 0, 0.32);
+}
+
+#boutton-valid:active {
+    transform: scale(0.98);
+}
+
+#boutton-valid:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+#boutton-valid i {
+    font-size: 20px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 20px 15px 23px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.22);
+
+    border-top: 1px solid rgba(80, 80, 80, 0.12);
+}
+
+.footer p {
+    margin-bottom: 8px;
+
+    color: #292929;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.footer p i {
+    margin-right: 5px;
+    color: var(--yellow-dark);
+}
+
+.footer span {
+    color: #666666;
+    font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 18px 12px;
+        background-attachment: scroll;
+    }
+
+    .form-card {
+        border-radius: 19px;
+    }
+
+    .header {
+        padding: 28px 18px 24px;
+    }
+
+    .logo {
+        width: 62px;
+        height: 62px;
+        font-size: 28px;
+    }
+
+    form {
+        padding: 25px 19px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .header p {
+        font-size: 12px;
+    }
+
+    .info-box {
+        padding: 13px;
+    }
+
+    #boutton-valid {
+        font-size: 12px;
+    }
+
+    .footer {
+        padding: 18px 10px;
+    }
+
+}
